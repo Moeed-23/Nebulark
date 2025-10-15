@@ -1,4 +1,3 @@
-//controllers/apikeyController.js
 import ApiKey from "../models/Apikey.js";
 import { generateAndHashApiKey } from "../utils/generateKey.js";
 

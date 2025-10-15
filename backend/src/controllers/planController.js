@@ -1,4 +1,3 @@
-// backend/src/controllers/planController.js
 import User from "../models/User.js";
 import { plansConfig } from "../config/plan.js";
 

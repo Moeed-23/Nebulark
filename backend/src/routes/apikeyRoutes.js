@@ -4,7 +4,6 @@ import { createApiKey, regenerateApiKey, regenerateApiKey1, getMyActiveApiKey } 
 import { listApiKeys } from "../controllers/apikeyController.js";
 const router = express.Router();
 
-// Protected route (requires Bearer JWT)
 router.post("/create", protect, createApiKey);
 router.get("/me", protect, getMyActiveApiKey);
 router.post("/regenerate", protect, regenerateApiKey1);

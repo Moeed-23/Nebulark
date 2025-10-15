@@ -10,7 +10,7 @@ export default function ValidationPlayground() {
     const handleValidate = async () => {
         const apiKey = localStorage.getItem("apiKey");
 
-        console.log("🔑 Loaded API Key from localStorage:", apiKey); // 👈 ADD THIS
+        console.log("🔑 Loaded API Key from localStorage:", apiKey); 
 
         if (!apiKey) {
             alert("No API key found! Please log in again.");
@@ -19,7 +19,7 @@ export default function ValidationPlayground() {
 
         try {
             const res = await axios.post(
-                `${API_URL}/api/validate`, // 👈 ensure trailing slash if needed
+                `${API_URL}/api/validate`, 
                 { phone: number },
                 {
                     headers: {

@@ -356,6 +356,7 @@ const Dashboard = () => {
                     <th className="px-3 py-2 border">Valid</th>
                     <th className="px-3 py-2 border">E.164</th>
                     <th className="px-3 py-2 border">Country</th>
+                    <th className="px-3 py-2 border">Line Type</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -365,6 +366,7 @@ const Dashboard = () => {
                       <td className="px-3 py-1 border">{r.valid ? "✅" : "❌"}</td>
                       <td className="px-3 py-1 border">{r.e164 || "-"}</td>
                       <td className="px-3 py-1 border">{r.country || "-"}</td>
+                      <td className="px-3 py-1 border">{r.lineType || "Unknown"}</td> {/* 👈 */}
                     </tr>
                   ))}
                 </tbody>

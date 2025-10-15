@@ -1,28 +1,8 @@
-// import mongoose from "mongoose";
-
-// const validationLogSchema = new mongoose.Schema({
-//   user: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
-//   apiKey: { type: mongoose.Schema.Types.ObjectId, ref: "ApiKey" },
-//   phone: { type: String },
-//   valid: { type: Boolean },
-//   createdAt: { type: Date, default: Date.now },
-// });
-
-// export default mongoose.model("ValidationLog", validationLogSchema);
-
-
 import mongoose from "mongoose";
 
 const validationLogSchema = new mongoose.Schema({
-  user: { 
-    type: mongoose.Schema.Types.ObjectId, 
-    ref: "User", 
-    required: true 
-  },
-  apiKey: { 
-    type: mongoose.Schema.Types.ObjectId, 
-    ref: "ApiKey" 
-  },
+  user: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
+  apiKey: { type: mongoose.Schema.Types.ObjectId, ref: "ApiKey" },
   phone: { type: String, required: true },
   valid: { type: Boolean, default: false },
   carrier: { type: String, default: "unknown" },

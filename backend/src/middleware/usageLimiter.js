@@ -1,7 +1,7 @@
 import User from "../models/User.js";
 
 const planLimits = {
-  free: 100,       // requests / month
+  free: 100,     
   pro: 5000,
   enterprise: 25000,
 };
@@ -11,7 +11,6 @@ export const enforceUsageLimit = async (req, res, next) => {
     const user = await User.findById(req.user._id);
     if (!user) return res.status(404).json({ message: "User not found" });
 
-    // Monthly reset
     const now = new Date();
     if (!user.resetDate || now > user.resetDate) {
       user.usageCount = 0;
@@ -19,15 +18,13 @@ export const enforceUsageLimit = async (req, res, next) => {
       await user.save();
     }
 
-    // Check plan limit
     const maxRequests = planLimits[user.plan] || planLimits.free;
     if (user.usageCount >= maxRequests) {
       return res.status(429).json({
         message: `Monthly limit exceeded for ${user.plan} plan.`,
       });
     }
-
-    // Continue
+    
     user.usageCount += 1;
     await user.save();
 

@@ -1,5 +1,3 @@
-// backend/src/config/plan.js
-
 export const plansConfig = {
   free: {
     name: "Free",

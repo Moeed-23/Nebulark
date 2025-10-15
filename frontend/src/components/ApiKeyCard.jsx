@@ -6,7 +6,6 @@ export default function ApiKeyCard() {
   const [loading, setLoading] = useState(false);
   const [fetching, setFetching] = useState(true);
 
-  // ✅ Fetch current API key on mount
   useEffect(() => {
     const fetchKey = async () => {
       try {
@@ -26,7 +25,6 @@ export default function ApiKeyCard() {
     fetchKey();
   }, []);
 
-  // ✅ Regenerate key
   const generate = async () => {
     if (!confirm('Regenerating will invalidate the old key. Continue?')) return;
     setLoading(true);

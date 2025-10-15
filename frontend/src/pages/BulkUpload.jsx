@@ -5,8 +5,7 @@ export default function BulkUpload() {
   const [file, setFile] = useState(null);
   const [progress, setProgress] = useState(0);
   const [uploading, setUploading] = useState(false);
-  const [results, setResults] = useState([]); // ✅ holds parsed rows
-
+  const [results, setResults] = useState([]); 
   const handleUpload = async () => {
     if (!file) return alert("Please select a CSV file first.");
 
@@ -22,7 +21,7 @@ export default function BulkUpload() {
       const res = await API.post("/api/validate/bulk", formData, {
         headers: {
           "Content-Type": "multipart/form-data",
-          "Api-Key": apiKey, // ✅ your backend uses this
+          "Api-Key": apiKey, 
         },
         onUploadProgress: (e) => {
           setProgress(Math.round((e.loaded * 100) / e.total));

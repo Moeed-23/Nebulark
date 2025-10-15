@@ -1,12 +1,3 @@
-// import bcrypt from "bcryptjs";
-
-// export const hashApiKey = async (key) => {
-//   const salt = await bcrypt.genSalt(10);
-//   const hashed = await bcrypt.hash(key, salt);
-//   return hashed;
-// };
-
-// utils/generateKey.js
 import crypto from "crypto";
 import bcrypt from "bcryptjs";
 

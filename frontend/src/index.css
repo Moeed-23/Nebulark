@@ -79,18 +79,15 @@ button:focus-visible {
 }
 
 
-/* Ensure all text has full opacity */
 * {
-  color: #1e293b !important; /* slate-800 */
+  color: #1e293b !important; 
   opacity: 1 !important;
 }
 
-/* Optional: make buttons more visible */
 button {
   color: #ffffff !important;
 }
 
-/* Prevent transparent text in cards */
 .card, .bg-white {
   color: #1e293b !important;
 }

@@ -1,4 +1,3 @@
-// backend/src/routes/analyticsRoutes.js
 import express from "express";
 import { getUsageStats } from "../controllers/analyticsController.js";
 import { jwtAuth } from "../middleware/authMiddleware.js";

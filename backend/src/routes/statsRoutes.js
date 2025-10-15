@@ -1,6 +1,6 @@
 import express from "express";
 import { getStats } from "../controllers/statsController.js";
-import { verifyToken  } from "../middleware/authMiddleware.js"; // ✅ whichever middleware you use
+import { verifyToken  } from "../middleware/authMiddleware.js"; 
 
 const router = express.Router();
 
